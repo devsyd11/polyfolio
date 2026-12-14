@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/polyfolio-logo.svg">
+    <img src="assets/logo/polyfolio-logo-light.svg" alt="polyfolio" width="420">
+  </picture>
+</p>
+
 # polyfolio
 
 Turn a portfolio website into **one `.jpg` that is four formats at once**:
@@ -10,6 +17,8 @@ Turn a portfolio website into **one `.jpg` that is four formats at once**:
 | `.zip` | an archive with normal copies of every layer |
 
 It is one file. Only the extension changes which program opens it.
+
+<p align="center"><img src="assets/demo/polyfolio-demo.gif" alt="polyfolio turning sydricafort.com into one file, then the file opening as a photo, a resume, a website and an archive" width="720"></p>
 
 ```
 > polyfolio sydricafort.com
@@ -135,6 +144,10 @@ verify(bytes);  // [{ layer: 'jpg' | 'pdf' | 'html' | 'zip', ok, detail }]
 ## Responsible use
 
 Image + HTML polyglots are a known way to slip scripts past "images only" upload checks. polyfolio removes all scripts and sandboxes the page, so its output cannot run code. Don't use it, or its techniques, to get files past security controls.
+
+## Logo
+
+The logo is in [`assets/logo`](assets/logo): the icon, the full logo for dark and light backgrounds, PNG sizes from 32 to 512 px, and a 1280 × 640 GitHub social preview. The name is outlined from [Archivo Black](https://fonts.google.com/specimen/Archivo+Black) (SIL Open Font License), so the SVGs look the same everywhere. `node scripts/export-logo.mjs` regenerates the PNGs.
 
 ## Development
 

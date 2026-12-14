@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="polyfolio">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#0d0e14" stroke="#22252e" stroke-width="2"/>
+  <g>
+    <circle cx="70" cy="56" r="22" fill="none" stroke="#f43f5e" stroke-width="13" stroke-dasharray="29.56 138.23" transform="rotate(6.51 70 56)"/>
+    <circle cx="70" cy="56" r="22" fill="none" stroke="#22d3ee" stroke-width="13" stroke-dasharray="29.56 138.23" transform="rotate(96.51 70 56)"/>
+    <circle cx="70" cy="56" r="22" fill="none" stroke="#a3e635" stroke-width="13" stroke-dasharray="29.56 138.23" transform="rotate(186.51 70 56)"/>
+    <circle cx="70" cy="56" r="22" fill="none" stroke="#fb923c" stroke-width="13" stroke-dasharray="29.56 138.23" transform="rotate(276.51 70 56)"/>
+    <rect x="41.5" y="27.5" width="13" height="76.5" rx="6.5" fill="#f2f3f5"/>
+  </g>
+</svg>
