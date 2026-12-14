@@ -25,7 +25,7 @@ function help() {
   ${h('OPTIONS')}
 ${o('-o, --out <file>', `output file ${c.gray('(default: <site-name>.jpg here)')}`)}${o('    --photo <file>', `photo for the .jpg layer ${c.gray("(default: the site's main photo)")}`)}${o('    --resume <file>', `PDF for the .pdf layer ${c.gray('(default: made from the site)')}`)}${o('    --print', 'use the page printed to PDF instead of a resume')}${o('    --copies', 'also write .pdf, .html and .zip copies')}${o('    --verbose', 'show the full result of every check')}${o('-q, --quiet', 'print only the saved file')}${o('-v, --version', 'show the version')}${o('-h, --help', 'show this help')}
   ${h('EXAMPLES')}
-    ${c.gray('$')} polyfolio sydricafort.com
+    ${c.gray('$')} polyfolio example.com
     ${c.gray('$')} polyfolio janedoe.dev --photo me.jpg --resume cv.pdf
 
   ${c.gray(`Needs Chrome, Edge or Chromium installed ${sym.dot} set POLYFOLIO_CHROME to use another`)}
@@ -73,7 +73,7 @@ async function main() {
   let url = positionals[0];
   if (!url) {
     interactive = true;
-    url = await ask(`  ${c.accent('?')} ${c.bold('Portfolio website')} ${c.gray('(e.g. sydricafort.com)')} ${c.gray(sym.arrow)} `);
+    url = await ask(`  ${c.accent('?')} ${c.bold('Portfolio website')} ${c.gray('(e.g. example.com)')} ${c.gray(sym.arrow)} `);
     if (!url) {
       process.exitCode = 1;
       return;
@@ -84,7 +84,7 @@ async function main() {
   try {
     new URL(url);
   } catch {
-    throw Object.assign(new Error(`"${positionals[0] ?? url}" is not a website address`), { hint: 'Try something like sydricafort.com' });
+    throw Object.assign(new Error(`"${positionals[0] ?? url}" is not a website address`), { hint: 'Try something like example.com' });
   }
   const host = new URL(url).hostname.replace(/^www\./, '');
   let out = path.resolve(opts.out ?? `${host.split('.')[0]}.jpg`);
