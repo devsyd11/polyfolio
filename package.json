@@ -1,0 +1,44 @@
+{
+  "name": "polyfolio",
+  "version": "0.4.0",
+  "description": "Turn a portfolio website into one file that is a photo, a PDF, a web page and a ZIP at once.",
+  "type": "module",
+  "bin": {
+    "polyfolio": "bin/cli.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./capture": "./src/capture.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:exe": "node scripts/build-exe.mjs"
+  },
+  "keywords": [
+    "polyglot",
+    "portfolio",
+    "resume",
+    "jpeg",
+    "pdf",
+    "zip",
+    "html"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^26.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pdfjs-dist": "^4.10.38",
+    "postject": "^1.0.0-alpha.6"
+  }
+}
